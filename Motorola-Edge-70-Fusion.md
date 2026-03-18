@@ -27,7 +27,7 @@ https://mobilekidukaan.in/buy-mobile-phones-motorola/motorola-edge-70-fusion
 
 Explore trusted mobile retailers near you:
 
-👉 https://mobilekidukaan.in/jaipur
+👉 https://mobilekidukaan.in/best-mobile-shop-near-me
 
 ---
 
