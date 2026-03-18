@@ -51,4 +51,4 @@ Mobile Ki Dukaan helps users:
 
 Browse mobile shops across cities and find the best deals:
 
-👉 https://mobilekidukaan.in/jaipur
+👉 https://mobilekidukaan.in/best-mobile-shop-near-me
